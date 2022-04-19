@@ -1,5 +1,3 @@
-# Beginnings of Machine Learning
-
 ## A Model for Machine Learning
 
 In his 1949 book "The Organization of Behavior", Canadian psychologist Donald Hebb created a model for brain cell interaction, which presented theories upon neurons and the communications between them, which would help to lay the foundation for the burgeoning field. 
