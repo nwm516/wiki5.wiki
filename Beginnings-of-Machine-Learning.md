@@ -1,4 +1,4 @@
-# Origins/Beginnings of Machine Learning
+# Beginnings of Machine Learning
 
 ## A Model for Machine Learning
 
