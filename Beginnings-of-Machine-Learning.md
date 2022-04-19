@@ -10,13 +10,16 @@ Arthur Samuel, considered a pioneer in the field of machine learning, is cited a
 
 ## The Perceptron and the uncertain future of Machine Learning
 
+Through the combination of both Hebb's model for brain cell interactions and Samuel's findings within machine learning, Cornell Aeronautical Laboratory's psychologist Frank Rosenblatt created the perceptron: software within a custom-built machine called the "Mark 1 perceptron", a machine originally designed for image recognition. Hopes were high initially for the perceptron's abilities but quickly dissipated once issues arose with the perceptron's issues with pattern recognition. This cast a shadow on the field of neural networks (and subsequently machine learning) for a good many years before later findings and the boom of internet growth and connectivity allowed for easier accessibility to digital data.   
 
 
-### Sources
+## Sources
 
 > [The History of Machine Learning: How Did It All Start? - Label Your Data](https://labelyourdata.com/articles/history-of-machine-learning-how-did-it-all-start "The History of Machine Learning: How Did It All Start?")
 
 > [A Brief History of Machine Learning - Dataversity](https://www.dataversity.net/a-brief-history-of-machine-learning/) 
 
 > [Timeline of machine learning - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_machine_learning)
+
+> [Perceptron - Wikipedia](https://en.wikipedia.org/wiki/Perceptron)
 
