@@ -1,8 +1,8 @@
 ## A Model for Machine Learning
 
-In his 1949 book "The Organization of Behavior", Canadian psychologist Donald Hebb created a model for brain cell interaction, which presented theories upon neurons and the communications between them, which would help to lay the foundation for the burgeoning field. 
+In his 1949 book "The Organization of Behavior", Canadian psychologist Donald Hebb created a model for brain cell interaction, which presented theories upon neurons and the communications between them, which would help to lay the foundation for the burgeoning field of machine learning. 
 
-The year 1951 would mark the creation of the first artificial neural network built within the SNARC machine. Created by Marvin Minksky and Dean Edmonds, the network consisted of 40 interconnected neurons called Hebb synapses, operating off of short and long-term memory.
+The year 1951 would mark the creation of the first artificial neural network built within the Stochastic neural analog reinforcement calculator, better known as SNARC. Created by Marvin Minksky and Dean Edmonds, the network consisted of 40 interconnected neurons called Hebb synapses, operating off of short and long-term memory.
 
 ## Machine Learning and Checkers
 
@@ -20,6 +20,8 @@ Through the combination of both Hebb's model for brain cell interactions and Sam
 > [A Brief History of Machine Learning - Dataversity](https://www.dataversity.net/a-brief-history-of-machine-learning/) 
 
 > [Timeline of machine learning - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_machine_learning)
+
+> [Stochastic neural analog reinforcement calculator - Wikipedia](https://en.wikipedia.org/wiki/Stochastic_neural_analog_reinforcement_calculator)
 
 > [Perceptron - Wikipedia](https://en.wikipedia.org/wiki/Perceptron)
 
