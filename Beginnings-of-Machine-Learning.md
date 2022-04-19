@@ -4,7 +4,7 @@ In his 1949 book "The Organization of Behavior", Canadian psychologist Donald He
 
 The year 1951 would mark the creation of the first artificial neural network built within the Stochastic neural analog reinforcement calculator, better known as SNARC. Created by Marvin Minksky and Dean Edmonds, SNARC's network consisted of 40 interconnected neurons called Hebb synapses, operating off of short and long-term memory, and is considered to be one of the first pioneering attempts at artificial intelligence.
 
-## Machine Learning and Checkers
+## "Machine Learning" and Checkers
 
 Arthur Samuel, considered a pioneer in the field of machine learning, is cited as having first popularized the term "machine learning" in the 1950's. Samuel created a computer program for "playing championship-level computer checkers" that utilized algorithms for finding optimal moves, along with designed mechanisms allowing for the program to improve upon its skills "by remembering previous checker moves and comparing them with chances of winning" through a process he deemed as rote learning. The Samuel Checkers-playing Program, as it would be called, demonstrated some of the earliest fundamental concepts of artificial intelligence.  
 
