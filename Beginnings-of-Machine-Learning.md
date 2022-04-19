@@ -6,7 +6,7 @@ The year 1951 would mark the creation of the first artificial neural network bui
 
 ## Machine Learning and Checkers
 
-Arthur Samuel, considered a pioneer in the field of machine learning, is cited as having first popularized the term "machine learning" in the 1950's. Samuel created a computer program for "playing championship-level computer checkers" that utilized algorithms for finding optimal moves, along with designed mechanisms allowing for the program to improve upon its skills "by remembering previous checker moves and comparing them with chances of winning" through a process he deemed as rote learning. 
+Arthur Samuel, considered a pioneer in the field of machine learning, is cited as having first popularized the term "machine learning" in the 1950's. Samuel created a computer program for "playing championship-level computer checkers" that utilized algorithms for finding optimal moves, along with designed mechanisms allowing for the program to improve upon its skills "by remembering previous checker moves and comparing them with chances of winning" through a process he deemed as rote learning. The Samuel Checkers-playing Program, as it would be called, demonstrated some of the earliest fundamental concepts of artificial intelligence.  
 
 ## The Perceptron and the uncertain future of Machine Learning
 
@@ -22,4 +22,6 @@ Through the combination of both Hebb's model for brain cell interactions and Sam
 > [Timeline of machine learning - Wikipedia](https://en.wikipedia.org/wiki/Timeline_of_machine_learning)
 
 > [Perceptron - Wikipedia](https://en.wikipedia.org/wiki/Perceptron)
+
+> [Arthur Samuel - Wikipedia](https://en.wikipedia.org/wiki/Arthur_Samuel)
 
